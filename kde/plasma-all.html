@@ -12,11 +12,11 @@
     <link rel="stylesheet" href="../stylesheets/lfs-print.css" type=
     "text/css" media="print" />
   </head>
-  <body class="blfs" id="blfs-r13.1-730">
+  <body class="blfs" id="blfs-r13.1-760">
     <div class="navheader">
       <h4>
         Beyond Linux<sup>®</sup> From Scratch <span class=
-        "phrase">(systemd</span> Edition) - Version r13.1-730
+        "phrase">(systemd</span> Edition) - Version r13.1-760
       </h4>
       <h3>
         Chapter&nbsp;32.&nbsp;KDE Plasma
@@ -41,7 +41,7 @@
         </li>
         <li class="home">
           <a accesskey="h" href="../index.html" title=
-          "Beyond Linux® From Scratch  (systemd  Edition) - Version r13.1-730">
+          "Beyond Linux® From Scratch  (systemd  Edition) - Version r13.1-760">
           Home</a>
         </li>
       </ul>
@@ -77,7 +77,7 @@
           <li class="listitem">
             <p>
               Download (HTTP): <a class="ulink" href=
-              "https://download.kde.org/stable/plasma/6.7.4">https://download.kde.org/stable/plasma/6.7.4</a>
+              "https://download.kde.org/stable/plasma/6.8.4">https://download.kde.org/stable/plasma/6.8.4</a>
             </p>
           </li>
           <li class="listitem">
@@ -115,9 +115,9 @@
         <a class="xref" href="../multimedia/ffmpeg.html" title=
         "FFmpeg-9.1">FFmpeg-9.1</a>, <a class="xref" href="../x/gtk3.html"
         title="GTK-3.24.52">GTK-3.24.52</a>, <a class="xref" href=
-        "frameworks6.html" title="Building KDE Frameworks 6.29.0 (KF6)">KDE
-        Frameworks-6.29.0</a>, <a class="xref" href="kirigami-addons.html"
-        title="kirigami-addons-1.13.1">kirigami-addons-1.13.1</a>, <a class=
+        "frameworks6.html" title="Building KDE Frameworks 6.32.0 (KF6)">KDE
+        Frameworks-6.32.0</a>, <a class="xref" href="kirigami-addons.html"
+        title="kirigami-addons-1.16.1">kirigami-addons-1.16.1</a>, <a class=
         "xref" href="kquickimageeditor.html" title=
         "kquickimageeditor-0.6.2.1">kquickimageeditor-0.6.2.1</a>, <a class=
         "xref" href="../general/libdisplay-info.html" title=
@@ -168,7 +168,7 @@
         "libinput-1.32.0">libinput-1.32.0</a>, <a class="xref" href=
         "../basicnet/libpcap.html" title="libpcap-1.11.1">libpcap-1.11.1</a>,
         <a class="xref" href="../general/libwacom.html" title=
-        "libwacom-2.20.0">libwacom-2.20.0</a> and <a class="xref" href=
+        "libwacom-2.20.1">libwacom-2.20.1</a> and <a class="xref" href=
         "../x/x7driver.html#xorg-wacom-driver" title=
         "Xorg Wacom Driver-1.2.4">Xorg Wacom Driver-1.2.4</a> (for
         wacomtablet), <a class="xref" href="../postlfs/linux-pam.html" title=
@@ -176,7 +176,7 @@
         "../general/lm-sensors.html" title=
         "lm-sensors-3-6-2">lm-sensors-3-6-2</a>, <a class="xref" href=
         "../x/oxygen-icons.html" title=
-        "oxygen-icons-6.29.0">oxygen-icons-6.29.0</a>, <a class="xref" href=
+        "oxygen-icons-6.32.0">oxygen-icons-6.32.0</a>, <a class="xref" href=
         "../general/pciutils.html" title=
         "pciutils-3.15.0">pciutils-3.15.0</a>, <a class="xref" href=
         "../general/power-profiles-daemon.html" title=
@@ -199,8 +199,8 @@
         <a class="xref" href="../general/accountsservice.html" title=
         "AccountsService-26.27.3">AccountsService-26.27.3</a>, <a class=
         "xref" href="../x/breeze-icons.html" title=
-        "breeze-icons-6.29.0">breeze-icons-6.29.0</a>, <a class="xref" href=
-        "kio-extras.html" title="kio-extras-26.04.3">kio-extras-26.04.3</a>,
+        "breeze-icons-6.32.0">breeze-icons-6.32.0</a>, <a class="xref" href=
+        "kio-extras.html" title="kio-extras-26.08.3">kio-extras-26.08.3</a>,
         <a class="xref" href="../postlfs/smartmontools.html" title=
         "smartmontools-7.5">smartmontools-7.5</a>, <a class="xref" href=
         "../x/xdg-desktop-portal.html" title=
@@ -239,7 +239,7 @@
           all at once:
         </p>
         <pre class="userinput"><kbd class=
-        "command">url=https://download.kde.org/stable/plasma/6.7.4/
+        "command">url=https://download.kde.org/stable/plasma/6.8.4/
 wget -r -nH -nd -A '*.xz' -np $url</kbd>
 <code class="literal">
 The options used here are:
@@ -259,7 +259,7 @@ The options used here are:
           follows:
         </p>
         <pre class="userinput"><kbd class=
-        "command">cat &gt; plasma-6.7.4.md5 &lt;&lt; "EOF"
+        "command">cat &gt; plasma-6.8.4.md5 &lt;&lt; "EOF"
 <code class=
 "literal">2a668e675bdf8dd5ae06b1e8b68a1f7e  kdecoration-6.7.4.tar.xz
 227422d0896d13924d99a74707b3e05c  libkscreen-6.7.4.tar.xz
@@ -523,7 +523,7 @@ export -f as_root</kbd></pre>
     as_root rm -rf $packagedir
     as_root /sbin/ldconfig
 
-done &lt; plasma-6.7.4.md5
+done &lt; plasma-6.8.4.md5
 
 exit</kbd></pre>
         <p>
@@ -710,7 +710,7 @@ startx</kbd></pre>
         </li>
         <li class="home">
           <a accesskey="h" href="../index.html" title=
-          "Beyond Linux® From Scratch  (systemd  Edition) - Version r13.1-730">
+          "Beyond Linux® From Scratch  (systemd  Edition) - Version r13.1-760">
           Home</a>
         </li>
       </ul>
