@@ -1,0 +1,119 @@
+diff --git a/wget-list b/wget-list
+index 8516e76198..2e007b221e 100644
+--- a/wget-list
++++ b/wget-list
+@@ -83,7 +83,7 @@ https://download.gnome.org/sources/gobject-introspection/1.86/gobject-introspect
+ https://www.linuxfromscratch.org/patches/blfs/svn/glib-skip_warnings-1.patch
+ https://download.gnome.org/sources/glibmm/2.66/glibmm-2.66.10.tar.xz
+ https://download.gnome.org/sources/glibmm/2.90/glibmm-2.90.0.tar.xz
+-https://github.com/jstedfast/gmime/releases/download/3.2.15/gmime-3.2.15.tar.xz
++https://github.com/jstedfast/gmime/releases/download/3.2.16/gmime-3.2.16.tar.xz
+ https://github.com/lfs-book/gmmlib/archive/v22.10.2/gmmlib-22.10.2.tar.gz
+ https://ftpmirror.gnu.org/gsl/gsl-2.9.tar.gz
+ https://download.gnome.org/sources/gspell/1.14/gspell-1.14.6.tar.xz
+@@ -107,7 +107,7 @@ https://download.gnome.org/sources/libcloudproviders/0.3/libcloudproviders-0.3.6
+ https://0pointer.de/lennart/projects/libdaemon/libdaemon-0.14.tar.gz
+ https://gitlab.freedesktop.org/emersion/libdisplay-info/-/releases/0.4.0/downloads/libdisplay-info-0.4.0.tar.xz
+ https://www.gnupg.org/ftp/gcrypt/libgcrypt/libgcrypt-1.12.4.tar.bz2
+-https://www.gnupg.org/ftp/gcrypt/libgpg-error/libgpg-error-1.61.tar.bz2
++https://www.gnupg.org/ftp/gcrypt/libgpg-error/libgpg-error-1.62.tar.bz2
+ https://download.gnome.org/sources/libgsf/1.14/libgsf-1.14.61.tar.xz
+ https://download.gnome.org/sources/libgudev/238/libgudev-238.tar.xz
+ https://github.com/hughsie/libgusb/releases/download/0.4.9/libgusb-0.4.9.tar.xz
+@@ -221,7 +221,7 @@ https://github.com/opencv/opencv_contrib/archive/4.13.0/opencv_contrib-4.13.0.ta
+ https://github.com/uclouvain/openjpeg/archive/v2.5.4/openjpeg-2.5.4.tar.gz
+ https://github.com/michaelrsweet/pdfio/releases/download/v1.6.4/pdfio-1.6.4.tar.gz
+ https://www.cairographics.org/releases/pixman-0.46.4.tar.gz
+-https://poppler.freedesktop.org/poppler-26.11.0.tar.xz
++https://poppler.freedesktop.org/poppler-26.12.0.tar.xz
+ https://poppler.freedesktop.org/poppler-data-0.4.12.tar.gz
+ https://downloads.sourceforge.net/potrace/potrace-1.16.tar.gz
+ https://github.com/qpdf/qpdf/releases/download/v12.4.2/qpdf-12.4.2.tar.gz
+@@ -514,7 +514,7 @@ https://files.pythonhosted.org/packages/source/r/recommonmark/recommonmark-0.7.1
+ https://files.pythonhosted.org/packages/source/r/requests/requests-2.34.2.tar.gz
+ https://www.linuxfromscratch.org/patches/blfs/svn/requests-use_system_certs-2.patch
+ https://github.com/scour-project/scour/archive/v0.38.2/scour-0.38.2.tar.gz
+-https://github.com/getsentry/sentry-python/releases/download/2.75.0/sentry_sdk-2.75.0.tar.gz
++https://github.com/getsentry/sentry-python/releases/download/3.0.2/sentry_sdk-3.0.2.tar.gz
+ https://files.pythonhosted.org/packages/source/s/six/six-1.17.0.tar.gz
+ https://files.pythonhosted.org/packages/source/s/sphinx/sphinx-9.2.0.tar.gz
+ https://files.pythonhosted.org/packages/source/s/sphinx_rtd_theme/sphinx_rtd_theme-3.1.0.tar.gz
+@@ -599,7 +599,7 @@ https://download.gnome.org/sources/network-manager-applet/1.34/network-manager-a
+ https://nmap.org/dist/nmap-7.993.tar.bz2
+ https://downloads.sourceforge.net/traceroute/traceroute-2.1.6.tar.gz
+ https://github.com/rfc1036/whois/archive/v5.6.6/whois-5.6.6.tar.gz
+-https://www.wireshark.org/download/src/all-versions/wireshark-4.6.10.tar.xz
++https://www.wireshark.org/download/src/all-versions/wireshark-5.0.0.tar.xz
+ https://github.com/c-ares/c-ares/releases/download/v1.34.9/c-ares-1.34.9.tar.gz
+ https://curl.se/download/curl-8.23.0.tar.xz
+ https://gitlab.freedesktop.org/geoclue/geoclue/-/archive/2.8.2/geoclue-2.8.2.tar.bz2
+@@ -616,7 +616,7 @@ https://download.gnome.org/sources/libnma/1.10/libnma-1.10.6.tar.xz
+ https://github.com/thkukuk/libnsl/releases/download/v2.0.1/libnsl-2.0.1.tar.xz
+ https://www.tcpdump.org/release/libpcap-1.11.1.tar.gz
+ https://github.com/rockdaboot/libpsl/releases/download/0.23.3/libpsl-0.23.3.tar.gz
+-https://gitlab.freedesktop.org/slirp/libslirp/-/archive/v4.9.7/libslirp-v4.9.7.tar.bz2
++https://gitlab.freedesktop.org/slirp/libslirp/-/archive/v4.9.8/libslirp-v4.9.8.tar.bz2
+ https://download.gnome.org/sources/libsoup/3.8/libsoup-3.8.1.tar.xz
+ https://downloads.sourceforge.net/libtirpc/libtirpc-1.3.8.tar.bz2
+ https://notroj.github.io/neon/neon-0.37.1.tar.gz
+@@ -637,7 +637,7 @@ https://downloads.isc.org/isc/kea/3.2.1/kea-3.2.1.tar.xz
+ https://github.com/proftpd/proftpd/archive/v1.3.9b/proftpd-1.3.9b.tar.gz
+ https://www.dovecot.org/releases/2.4/dovecot-2.4.5.tar.gz
+ https://downloads.exim.org/exim4/exim-4.100.3.tar.xz
+-https://ghostarchive.org/postfix/postfix-release/official/postfix-3.11.7.tar.gz
++https://ghostarchive.org/postfix/postfix-release/official/postfix-3.11.8.tar.gz
+ https://git.openldap.org/openldap/openldap/-/archive/LMDB_1.0.3/openldap-LMDB_1.0.3.tar.bz2
+ https://downloads.mariadb.org/interstitial/mariadb-12.3.4/source/mariadb-12.3.4.tar.gz
+ https://ftp.postgresql.org/pub/source/v19.0/postgresql-19.0.tar.bz2
+@@ -714,7 +714,7 @@ https://www.linuxfromscratch.org/patches/blfs/svn/qtwebengine-6.140.0-icu4c_79-1
+ https://www.freedesktop.org/software/startup-notification/releases/startup-notification-0.12.tar.gz
+ https://github.com/KhronosGroup/Vulkan-Headers/archive/vulkan-sdk-1.4.363.0/Vulkan-Headers-vulkan-sdk-1.4.363.0.tar.gz
+ https://github.com/KhronosGroup/Vulkan-Loader/archive/vulkan-sdk-1.4.363.0/Vulkan-Loader-vulkan-sdk-1.4.363.0.tar.gz
+-https://webkitgtk.org/releases/webkitgtk-2.54.3.tar.xz
++https://webkitgtk.org/releases/webkitgtk-2.54.4.tar.xz
+ https://gitlab.freedesktop.org/wlroots/wlroots/-/archive/0.20.2/wlroots-0.20.2.tar.bz2
+ https://github.com/flatpak/xdg-desktop-portal/releases/download/1.22.1/xdg-desktop-portal-1.22.1.tar.xz
+ https://github.com/flatpak/xdg-desktop-portal-gtk/releases/download/1.15.3/xdg-desktop-portal-gtk-1.15.3.tar.xz
+@@ -743,6 +743,7 @@ https://download.kde.org/stable/phonon/phonon-backend-vlc/0.12.0/phonon-backend-
+ https://download.kde.org/stable/polkit-qt-1/polkit-qt-1-0.201.1.tar.xz
+ https://download.kde.org/stable/plasma-wayland-protocols/plasma-wayland-protocols-1.23.0.tar.xz
+ https://github.com/dmtx/libdmtx/archive/v0.7.8/libdmtx-0.7.8.tar.gz
++https://www.linuxfromscratch.org/patches/blfs/svn/kholidays-6.32.0-flex_fixes-1.patch
+ https://download.kde.org/stable/release-service/26.08.3/src/ark-26.08.3.tar.xz
+ https://download.kde.org/stable/release-service/26.08.3/src/dolphin-26.08.3.tar.xz
+ https://download.kde.org/stable/release-service/26.08.3/src/dolphin-plugins-26.08.3.tar.xz
+@@ -763,13 +764,14 @@ https://download.kde.org/stable/release-service/26.08.3/src/gwenview-26.08.3.tar
+ https://download.kde.org/stable/release-service/26.08.3/src/libkcddb-26.08.3.tar.xz
+ https://download.kde.org/stable/release-service/26.08.3/src/k3b-26.08.3.tar.xz
+ https://download.kde.org/stable/kirigami-addons/kirigami-addons-1.16.1.tar.xz
+-https://download.kde.org/stable/pulseaudio-qt/pulseaudio-qt-1.8.1.tar.xz
++https://download.kde.org/stable/pulseaudio-qt/pulseaudio-qt-1.9.0.tar.xz
+ https://github.com/frankosterfeld/qtkeychain/archive/0.16.0/qtkeychain-0.16.0.tar.gz
+-https://github.com/KDE/kquickimageeditor/archive/v0.6.2.1/kquickimageeditor-0.6.2.1.tar.gz
++https://github.com/KDE/kquickimageeditor/archive/v0.7.0.1/kquickimageeditor-0.7.0.1.tar.gz
+ https://gitlab.freedesktop.org/bolt/bolt/-/archive/0.9.11/bolt-0.9.11.tar.gz
+ https://github.com/corrosion-rs/corrosion/archive/v0.6.1/corrosion-0.6.1.tar.gz
+ https://github.com/DanBloomberg/leptonica/releases/download/1.87.0/leptonica-1.87.0.tar.gz
+ https://github.com/tesseract-ocr/tesseract/archive/5.5.3/tesseract-5.5.3.tar.gz
++https://download.kde.org/stable/cxx-rust-cssparser/cxx-rust-cssparser-1.1.0.tar.xz
+ https://download.gnome.org/sources/gcr/3.41/gcr-3.41.2.tar.xz
+ https://download.gnome.org/sources/gcr/4.4/gcr-4.4.1.tar.xz
+ https://download.gnome.org/sources/gsettings-desktop-schemas/51/gsettings-desktop-schemas-51.0.tar.xz
+@@ -790,7 +792,7 @@ https://download.gnome.org/sources/gweather-locations/2026/gweather-locations-20
+ https://download.gnome.org/sources/libgweather/4.6/libgweather-4.6.0.tar.xz
+ https://download.gnome.org/sources/libpeas/1.38/libpeas-1.38.1.tar.xz
+ https://download.gnome.org/sources/libshumate/1.7/libshumate-1.7.1.tar.xz
+-https://download.gnome.org/sources/evolution-data-server/3.62/evolution-data-server-3.62.1.tar.xz
++https://download.gnome.org/sources/evolution-data-server/3.62/evolution-data-server-3.62.2.tar.xz
+ https://download.gnome.org/sources/tinysparql/3.12/tinysparql-3.12.0.tar.xz
+ https://download.gnome.org/sources/localsearch/3.12/localsearch-3.12.0.tar.xz
+ https://download.gnome.org/sources/gsound/1.0/gsound-1.0.3.tar.xz
+@@ -817,7 +819,7 @@ https://download.gnome.org/sources/yelp/49/yelp-49.2.tar.xz
+ https://download.gnome.org/sources/baobab/50/baobab-50.0.tar.xz
+ https://download.gnome.org/sources/brasero/3.12/brasero-3.12.4.tar.xz
+ https://download.gnome.org/sources/evince/48/evince-48.5.tar.xz
+-https://download.gnome.org/sources/evolution/3.62/evolution-3.62.1.tar.xz
++https://download.gnome.org/sources/evolution/3.62/evolution-3.62.2.tar.xz
+ https://download.gnome.org/sources/file-roller/44/file-roller-44.8.tar.xz
+ https://download.gnome.org/sources/gnome-calculator/51/gnome-calculator-51.1.tar.xz
+ https://download.gnome.org/sources/gnome-color-manager/3.36/gnome-color-manager-3.36.2.tar.xz
