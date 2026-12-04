@@ -12,11 +12,11 @@
     <link rel="stylesheet" href="../stylesheets/lfs-print.css" type=
     "text/css" media="print" />
   </head>
-  <body class="blfs" id="blfs-r13.1-760">
+  <body class="blfs" id="blfs-r13.1-780">
     <div class="navheader">
       <h4>
         Beyond Linux<sup>®</sup> From Scratch <span class=
-        "phrase">(systemd</span> Edition) - Version r13.1-760
+        "phrase">(systemd</span> Edition) - Version r13.1-780
       </h4>
       <h3>
         Chapter&nbsp;30.&nbsp;KDE Frameworks 6
@@ -42,7 +42,7 @@
         </li>
         <li class="home">
           <a accesskey="h" href="../index.html" title=
-          "Beyond Linux® From Scratch  (systemd  Edition) - Version r13.1-760">
+          "Beyond Linux® From Scratch  (systemd  Edition) - Version r13.1-780">
           Home</a>
         </li>
       </ul>
@@ -101,6 +101,20 @@
           <li class="listitem">
             <p>
               Estimated build time: 11 SBU (using parallelism=8)
+            </p>
+          </li>
+        </ul>
+      </div>
+      <h3>
+        Additional Downloads
+      </h3>
+      <div class="itemizedlist">
+        <ul class="compact">
+          <li class="listitem">
+            <p>
+              Required patch: <a class="ulink" href=
+              "https://www.linuxfromscratch.org/patches/blfs/svn/kholidays-6.32.0-flex_fixes-1.patch">
+              https://www.linuxfromscratch.org/patches/blfs/svn/kholidays-6.32.0-flex_fixes-1.patch</a>
             </p>
           </li>
         </ul>
@@ -372,7 +386,7 @@ EOF</kbd></pre>
             </li>
             <li class="listitem">
               <p>
-                This icon packages are covered separately at <a class="xref"
+                The icon packages are covered separately at <a class="xref"
                 href="../x/breeze-icons.html" title=
                 "breeze-icons-6.32.0">breeze-icons-6.32.0</a> and <a class=
                 "xref" href="../x/oxygen-icons.html" title=
@@ -491,6 +505,10 @@ ln -sfv /usr/lib/systemd    $KF6_PREFIX/lib</kbd></pre>
           popd
           rm -rf $packagedir
           continue
+          ;;
+
+        kholidays)
+          patch -Np1 -i ../../kholidays-6.32.0-flex_fixes-1.patch
           ;;
       esac
 
@@ -974,7 +992,7 @@ ln -sfvn kf6-6.32.0 /opt/kf6</kbd></pre>
         </li>
         <li class="home">
           <a accesskey="h" href="../index.html" title=
-          "Beyond Linux® From Scratch  (systemd  Edition) - Version r13.1-760">
+          "Beyond Linux® From Scratch  (systemd  Edition) - Version r13.1-780">
           Home</a>
         </li>
       </ul>
