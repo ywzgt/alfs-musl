@@ -1,0 +1,80 @@
+diff --git a/wget-list b/wget-list
+index 2e007b221e..9149d7ad24 100644
+--- a/wget-list
++++ b/wget-list
+@@ -10,8 +10,8 @@ https://www.gnupg.org/ftp/gcrypt/gpgme/gpgme-2.3.1.tar.bz2
+ https://www.gnupg.org/ftp/gcrypt/gpgmepp/gpgmepp-2.2.0.tar.xz
+ https://www.netfilter.org/projects/iptables/files/iptables-1.8.13.tar.xz
+ https://www.kernel.org/pub/linux/libs/security/linux-privs/libcap2/libcap-2.78.tar.xz
+-https://github.com/linux-pam/linux-pam/releases/download/v1.7.3/Linux-PAM-1.7.3.tar.xz
+-https://anduin.linuxfromscratch.org/BLFS/Linux-PAM/Linux-PAM-1.7.3-docs.tar.xz
++https://github.com/linux-pam/linux-pam/releases/download/v1.7.4/Linux-PAM-1.7.4.tar.xz
++https://anduin.linuxfromscratch.org/BLFS/Linux-PAM/Linux-PAM-1.7.4-docs.tar.xz
+ https://downloads.sourceforge.net/liboauth/liboauth-1.0.3.tar.gz
+ https://www.linuxfromscratch.org/patches/blfs/svn/liboauth-1.0.3-openssl-1.1.0-3.patch
+ https://github.com/libpwquality/libpwquality/releases/download/libpwquality-1.4.5/libpwquality-1.4.5.tar.bz2
+@@ -177,7 +177,7 @@ https://github.com/nemtrif/utfcpp/archive/v5.0.0/utfcpp-5.0.0.tar.gz
+ https://gitlab.freedesktop.org/wayland/wayland/-/releases/1.26.0/downloads/wayland-1.26.0.tar.xz
+ https://gitlab.freedesktop.org/wayland/wayland-protocols/-/releases/1.50/downloads/wayland-protocols-1.50.tar.xz
+ https://anduin.linuxfromscratch.org/BLFS/wv/wv-1.2.9.tar.gz
+-https://oligarchy.co.uk/xapian/2.0.0/xapian-core-2.0.0.tar.xz
++https://oligarchy.co.uk/xapian/2.2.0/xapian-core-2.2.0.tar.xz
+ https://github.com/ibireme/yyjson/archive/0.13.0/yyjson-0.13.0.tar.gz
+ https://downloads.sourceforge.net/aa-project/aalib-1.4rc5.tar.gz
+ https://download.gimp.org/pub/babl/0.1/babl-0.1.128.tar.xz
+@@ -320,7 +320,7 @@ https://www.lua.org/ftp/lua-5.5.1.tar.gz
+ https://www.linuxfromscratch.org/patches/blfs/svn/lua-5.5.1-shared_library-1.patch
+ https://www.lua.org/tests/lua-5.5.1-tests.tar.gz
+ https://anduin.linuxfromscratch.org/BLFS/luajit/luajit-20260213.tar.xz
+-https://www.mercurial-scm.org/release/mercurial-7.2.4.tar.gz
++https://www.mercurial-scm.org/release/mercurial-7.2.6.tar.gz
+ https://www.nasm.us/pub/nasm/releasebuilds/3.02/nasm-3.02.tar.xz
+ https://www.nasm.us/pub/nasm/releasebuilds/3.02/nasm-3.02-xdoc.tar.xz
+ https://github.com/NixOS/patchelf/releases/download/0.19.3/patchelf-0.19.3.tar.gz
+@@ -486,7 +486,7 @@ https://files.pythonhosted.org/packages/source/b/build/build-1.6.1.tar.gz
+ https://github.com/psf/cachecontrol/archive/v0.15.0/cachecontrol-0.15.0.tar.gz
+ https://files.pythonhosted.org/packages/source/c/cssselect/cssselect-1.6.0.tar.gz
+ https://files.pythonhosted.org/packages/source/c/cython/cython-3.3.2.tar.gz
+-https://files.pythonhosted.org/packages/source/p/python-dbusmock/python_dbusmock-0.38.1.tar.gz
++https://files.pythonhosted.org/packages/source/p/python-dbusmock/python_dbusmock-0.38.2.tar.gz
+ https://dbus.freedesktop.org/releases/dbus-python/dbus_python-1.5.1.tar.gz
+ https://files.pythonhosted.org/packages/source/d/docutils/docutils-0.23.1.tar.gz
+ https://files.pythonhosted.org/packages/source/d/doxypypy/doxypypy-0.8.8.7.tar.gz
+@@ -585,7 +585,7 @@ https://www.eecis.udel.edu/~ntp/ntp_spool/ntp4/ntp-4.2/ntp-4.2.8p18.tar.gz
+ https://www.linuxfromscratch.org/patches/blfs/svn/ntp-4.2.8p18-openssl_4-1.patch
+ https://downloads.sourceforge.net/rpcbind/rpcbind-1.3.1.tar.bz2
+ https://www.samba.org/ftp/rsync/src/rsync-3.5.2.tar.gz
+-https://download.samba.org/pub/samba/stable/samba-4.25.1.tar.gz
++https://download.samba.org/pub/samba/stable/samba-4.25.2.tar.gz
+ https://ftpmirror.gnu.org/wget/wget-1.25.0.tar.gz
+ https://www.kernel.org/pub/software/network/iw/iw-6.17.tar.xz
+ https://hewlettpackard.github.io/wireless-tools/wireless_tools.29.tar.gz
+@@ -763,7 +763,7 @@ https://download.kde.org/stable/release-service/26.08.3/src/libkdcraw-26.08.3.ta
+ https://download.kde.org/stable/release-service/26.08.3/src/gwenview-26.08.3.tar.xz
+ https://download.kde.org/stable/release-service/26.08.3/src/libkcddb-26.08.3.tar.xz
+ https://download.kde.org/stable/release-service/26.08.3/src/k3b-26.08.3.tar.xz
+-https://download.kde.org/stable/kirigami-addons/kirigami-addons-1.16.1.tar.xz
++https://download.kde.org/stable/kirigami-addons/kirigami-addons-1.16.2.tar.xz
+ https://download.kde.org/stable/pulseaudio-qt/pulseaudio-qt-1.9.0.tar.xz
+ https://github.com/frankosterfeld/qtkeychain/archive/0.16.0/qtkeychain-0.16.0.tar.gz
+ https://github.com/KDE/kquickimageeditor/archive/v0.7.0.1/kquickimageeditor-0.7.0.1.tar.gz
+@@ -808,8 +808,8 @@ https://download.gnome.org/sources/gnome-keyring/51/gnome-keyring-51.1.tar.xz
+ https://download.gnome.org/sources/gnome-settings-daemon/51/gnome-settings-daemon-51.1.tar.xz
+ https://download.gnome.org/sources/tecla/51/tecla-51.0.tar.xz
+ https://download.gnome.org/sources/gnome-control-center/51/gnome-control-center-51.2.1.tar.xz
+-https://download.gnome.org/sources/mutter/51/mutter-51.1.tar.xz
+-https://download.gnome.org/sources/gnome-shell/51/gnome-shell-51.1.tar.xz
++https://download.gnome.org/sources/mutter/51/mutter-51.2.tar.xz
++https://download.gnome.org/sources/gnome-shell/51/gnome-shell-51.2.tar.xz
+ https://download.gnome.org/sources/gnome-shell-extensions/51/gnome-shell-extensions-51.0.tar.xz
+ https://download.gnome.org/sources/gnome-extensions-app/51/gnome-extensions-app-51.alpha.tar.xz
+ https://download.gnome.org/sources/gnome-session/51/gnome-session-51.0.tar.xz
+@@ -1013,7 +1013,7 @@ https://downloads.xiph.org/releases/cdparanoia/cdparanoia-III-10.2.src.tgz
+ https://www.linuxfromscratch.org/patches/blfs/svn/cdparanoia-III-10.2-gcc_fixes-1.patch
+ https://download.kde.org/stable/release-service/26.08.3/src/kwave-26.08.3.tar.xz
+ https://downloads.sourceforge.net/lame/lame-3.100.tar.gz
+-https://downloads.sourceforge.net/mpg123/mpg123-1.33.7.tar.bz2
++https://downloads.sourceforge.net/mpg123/mpg123-1.34.0.tar.bz2
+ https://www.freedesktop.org/software/pulseaudio/pavucontrol/pavucontrol-6.2.tar.xz
+ https://github.com/nicklan/pnmixer/releases/download/v0.7.2/pnmixer-v0.7.2.tar.gz
+ https://downloads.xiph.org/releases/vorbis/vorbis-tools-1.4.3.tar.gz
