@@ -5,18 +5,18 @@
   <head>
     <meta http-equiv="Content-Type" content="application/xhtml+xml; charset=utf-8" />
     <title>
-      Guile-3.0.11
+      Guile-3.0.12
     </title>
     <link rel="stylesheet" type="text/css" href="../stylesheets/lfs.css" />
     <meta name="generator" content="DocBook XSL Stylesheets Vsnapshot" />
     <link rel="stylesheet" href="../stylesheets/lfs-print.css" type=
     "text/css" media="print" />
   </head>
-  <body class="blfs" id="blfs-r13.1-797">
+  <body class="blfs" id="blfs-r13.1-803">
     <div class="navheader">
       <h4>
         Beyond Linux<sup>®</sup> From Scratch <span class=
-        "phrase">(systemd</span> Edition) - Version r13.1-797
+        "phrase">(systemd</span> Edition) - Version r13.1-803
       </h4>
       <h3>
         Chapter&nbsp;13.&nbsp;Programming
@@ -41,13 +41,13 @@
         </li>
         <li class="home">
           <a accesskey="h" href="../index.html" title=
-          "Beyond Linux® From Scratch  (systemd  Edition) - Version r13.1-797">
+          "Beyond Linux® From Scratch  (systemd  Edition) - Version r13.1-803">
           Home</a>
         </li>
       </ul>
     </div>
     <h1 class="sect1">
-      <a id="guile" name="guile"></a>Guile-3.0.11
+      <a id="guile" name="guile"></a>Guile-3.0.12
     </h1>
     <div class="sect1" lang="en" xml:lang="en">
       <div class="package" lang="en" xml:lang="en">
@@ -79,27 +79,27 @@
             <li class="listitem">
               <p>
                 Download (HTTP): <a class="ulink" href=
-                "https://ftpmirror.gnu.org/guile/guile-3.0.11.tar.xz">https://ftpmirror.gnu.org/guile/guile-3.0.11.tar.xz</a>
+                "https://ftpmirror.gnu.org/guile/guile-3.0.12.tar.xz">https://ftpmirror.gnu.org/guile/guile-3.0.12.tar.xz</a>
               </p>
             </li>
             <li class="listitem">
               <p>
-                Download MD5 sum: f215f364387f6c9b008efaa11e8079dc
+                Download MD5 sum: 3023e37b94029676f500613959380808
               </p>
             </li>
             <li class="listitem">
               <p>
-                Download size: 5.6 MB
+                Download size: 5.9 MB
               </p>
             </li>
             <li class="listitem">
               <p>
-                Estimated disk space required: 195 MB (add 3 MB for tests)
+                Estimated disk space required: 203 MB (add 4 MB for tests)
               </p>
             </li>
             <li class="listitem">
               <p>
-                Estimated build time: 4.2 SBU (Using parallelism=4; add 0.3
+                Estimated build time: 3.7 SBU (Using parallelism=4; add 0.4
                 SBU for tests)
               </p>
             </li>
@@ -136,7 +136,7 @@
         <pre class="userinput"><kbd class=
         "command">./configure --prefix=/usr    \
             --disable-static \
-            --docdir=/usr/share/doc/guile-3.0.11 &amp;&amp;
+            --docdir=/usr/share/doc/guile-3.0.12 &amp;&amp;
 make      &amp;&amp;
 make html &amp;&amp;
 
@@ -145,7 +145,7 @@ makeinfo --plaintext -o doc/ref/guile.txt doc/ref/guile.texi</kbd></pre>
         <p>
           When running the test suite, first remove a failing test that halts
           the tests: <span class="command"><strong>rm
-          test-suite/tests/srfi-207.test</strong></span>. Then to test the
+          test-suite/tests/tree-il.test</strong></span>. Then to test the
           results, issue: <span class=
           "command"><strong>./check-guile</strong></span>.
         </p>
@@ -157,15 +157,15 @@ make install-html &amp;&amp;
 
 mkdir -p                       /usr/share/gdb/auto-load/usr/lib &amp;&amp;
 mv /usr/lib/libguile-*-gdb.scm /usr/share/gdb/auto-load/usr/lib &amp;&amp;
-mv /usr/share/doc/guile-3.0.11/{guile.html,ref} &amp;&amp;
-mv /usr/share/doc/guile-3.0.11/r5rs{.html,}     &amp;&amp;
+mv /usr/share/doc/guile-3.0.12/{guile.html,ref} &amp;&amp;
+mv /usr/share/doc/guile-3.0.12/r5rs{.html,}     &amp;&amp;
 
 find examples -name "Makefile*" -delete         &amp;&amp;
-cp -vR examples   /usr/share/doc/guile-3.0.11   &amp;&amp;
+cp -vR examples   /usr/share/doc/guile-3.0.12   &amp;&amp;
 
 for DIRNAME in r5rs ref; do
   install -v -m644  doc/${DIRNAME}/*.txt \
-                    /usr/share/doc/guile-3.0.11/${DIRNAME}
+                    /usr/share/doc/guile-3.0.12/${DIRNAME}
 done &amp;&amp;
 unset DIRNAME</kbd></pre>
       </div>
@@ -197,7 +197,7 @@ unset DIRNAME</kbd></pre>
             <div class="seg">
               <strong class="segtitle">Installed Directories:</strong>
               <span class="segbody">/usr/include/guile, /usr/lib/guile,
-              /usr/share/doc/guile-3.0.11 and /usr/share/guile</span>
+              /usr/share/doc/guile-3.0.12 and /usr/share/guile</span>
             </div>
           </div>
         </div>
@@ -318,7 +318,7 @@ unset DIRNAME</kbd></pre>
         </li>
         <li class="home">
           <a accesskey="h" href="../index.html" title=
-          "Beyond Linux® From Scratch  (systemd  Edition) - Version r13.1-797">
+          "Beyond Linux® From Scratch  (systemd  Edition) - Version r13.1-803">
           Home</a>
         </li>
       </ul>

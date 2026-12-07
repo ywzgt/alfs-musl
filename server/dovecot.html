@@ -12,11 +12,11 @@
     <link rel="stylesheet" href="../stylesheets/lfs-print.css" type=
     "text/css" media="print" />
   </head>
-  <body class="blfs" id="blfs-r13.1-797">
+  <body class="blfs" id="blfs-r13.1-803">
     <div class="navheader">
       <h4>
         Beyond Linux<sup>®</sup> From Scratch <span class=
-        "phrase">(systemd</span> Edition) - Version r13.1-797
+        "phrase">(systemd</span> Edition) - Version r13.1-803
       </h4>
       <h3>
         Chapter&nbsp;21.&nbsp;Mail Server Software
@@ -41,7 +41,7 @@
         </li>
         <li class="home">
           <a accesskey="h" href="../index.html" title=
-          "Beyond Linux® From Scratch  (systemd  Edition) - Version r13.1-797">
+          "Beyond Linux® From Scratch  (systemd  Edition) - Version r13.1-803">
           Home</a>
         </li>
       </ul>
@@ -187,6 +187,7 @@ useradd -c "Dovecot login user" -d /dev/null -u 43 \
         "command">./configure --prefix=/usr                          \
             --sysconfdir=/etc                      \
             --localstatedir=/var                   \
+            --without-lua                          \
             --docdir=/usr/share/doc/dovecot-2.4.5  \
             --disable-static                       \
             CXX="g++ -std=gnu++17"                 &amp;&amp;
@@ -217,6 +218,13 @@ make</kbd></pre>
           not.
         </p>
         <p>
+          <em class="parameter"><code>--without-lua</code></em>: prevents a
+          failure if <a class="xref" href="../general/lua.html" title=
+          "Lua-5.5.1">Lua-5.5.1</a> is installed, because this version of
+          <span class="application">dovecot</span> is only compatible with
+          lua-5.4 or lower.
+        </p>
+        <p>
           <code class="option">--with-ldap</code>: This switch enables
           <span class="application">OpenLDAP</span> authentication support.
         </p>
@@ -231,11 +239,6 @@ make</kbd></pre>
         <p>
           <code class="option">--with-sqlite</code>: This switch enables
           <span class="application">SQLite</span> database support.
-        </p>
-        <p>
-          <code class="option">--with-lua=no</code>: This switch enables
-          <span class="application">Lua</span> plugin support. This includes
-          a mail and push notification plugin.
         </p>
       </div>
       <div class="configuration" lang="en" xml:lang="en">
@@ -446,7 +449,7 @@ EOF</kbd></pre>
         </li>
         <li class="home">
           <a accesskey="h" href="../index.html" title=
-          "Beyond Linux® From Scratch  (systemd  Edition) - Version r13.1-797">
+          "Beyond Linux® From Scratch  (systemd  Edition) - Version r13.1-803">
           Home</a>
         </li>
       </ul>
