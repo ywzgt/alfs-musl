@@ -5,18 +5,18 @@
   <head>
     <meta http-equiv="Content-Type" content="application/xhtml+xml; charset=utf-8" />
     <title>
-      Transmission-4.1.4
+      Transmission-4.1.5
     </title>
     <link rel="stylesheet" type="text/css" href="../stylesheets/lfs.css" />
     <meta name="generator" content="DocBook XSL Stylesheets Vsnapshot" />
     <link rel="stylesheet" href="../stylesheets/lfs-print.css" type=
     "text/css" media="print" />
   </head>
-  <body class="blfs" id="blfs-r13.1-819">
+  <body class="blfs" id="blfs-r13.1-824">
     <div class="navheader">
       <h4>
         Beyond Linux<sup>®</sup> From Scratch <span class=
-        "phrase">(systemd</span> Edition) - Version r13.1-819
+        "phrase">(systemd</span> Edition) - Version r13.1-824
       </h4>
       <h3>
         Chapter&nbsp;41.&nbsp;Other X-based Programs
@@ -42,13 +42,13 @@
         </li>
         <li class="home">
           <a accesskey="h" href="../index.html" title=
-          "Beyond Linux® From Scratch  (systemd  Edition) - Version r13.1-819">
+          "Beyond Linux® From Scratch  (systemd  Edition) - Version r13.1-824">
           Home</a>
         </li>
       </ul>
     </div>
     <h1 class="sect1">
-      <a id="transmission" name="transmission"></a>Transmission-4.1.4
+      <a id="transmission" name="transmission"></a>Transmission-4.1.5
     </h1>
     <div class="sect1" lang="en" xml:lang="en">
       <div class="package" lang="en" xml:lang="en">
@@ -80,13 +80,13 @@
             <li class="listitem">
               <p>
                 Download (HTTP): <a class="ulink" href=
-                "https://github.com/transmission/transmission/releases/download/4.1.4/transmission-4.1.4.tar.xz">
-                https://github.com/transmission/transmission/releases/download/4.1.4/transmission-4.1.4.tar.xz</a>
+                "https://github.com/transmission/transmission/releases/download/4.1.5/transmission-4.1.5.tar.xz">
+                https://github.com/transmission/transmission/releases/download/4.1.5/transmission-4.1.5.tar.xz</a>
               </p>
             </li>
             <li class="listitem">
               <p>
-                Download MD5 sum: 5f386e496b2a903cc4bb70c8030262b9
+                Download MD5 sum: c928faf0d228c9addcc38d04f9c342aa
               </p>
             </li>
             <li class="listitem">
@@ -96,7 +96,7 @@
             </li>
             <li class="listitem">
               <p>
-                Estimated disk space required: 340 MB (with both GUI
+                Estimated disk space required: 351 MB (with both GUI
                 interfaces)
               </p>
             </li>
@@ -116,7 +116,7 @@
         </h4>
         <p class="required">
           <a class="xref" href="../basicnet/curl.html" title=
-          "cURL-8.23.0">cURL-8.23.0</a>
+          "cURL-8.24.0">cURL-8.24.0</a>
         </p>
         <h4>
           Recommended
@@ -165,11 +165,6 @@
           Installation of Transmission
         </h2>
         <p>
-          First, fix building this package with Qt-6.12.1 or later:
-        </p>
-        <pre class="userinput"><kbd class=
-        "command">sed -i '/QEvent/a#include &lt;QFile&gt;' qt/DetailsDialog.cc</kbd></pre>
-        <p>
           Install <span class="application">Transmission</span> by running
           the following commands:
         </p>
@@ -178,7 +173,7 @@ cd    build &amp;&amp;
 
 cmake -D CMAKE_INSTALL_PREFIX=/usr \
       -D CMAKE_BUILD_TYPE=Release  \
-      -D CMAKE_INSTALL_DOCDIR=/usr/share/doc/transmission-4.1.4 \
+      -D CMAKE_INSTALL_DOCDIR=/usr/share/doc/transmission-4.1.5 \
       .. &amp;&amp;
 
 make</kbd></pre>
@@ -246,7 +241,7 @@ make</kbd></pre>
             <div class="seg">
               <strong class="segtitle">Installed Directory:</strong>
               <span class="segbody">/usr/share/transmission (contains the web
-              client) and /usr/share/doc/transmission-4.1.4</span>
+              client) and /usr/share/doc/transmission-4.1.5</span>
             </div>
           </div>
         </div>
@@ -391,7 +386,7 @@ make</kbd></pre>
         </li>
         <li class="home">
           <a accesskey="h" href="../index.html" title=
-          "Beyond Linux® From Scratch  (systemd  Edition) - Version r13.1-819">
+          "Beyond Linux® From Scratch  (systemd  Edition) - Version r13.1-824">
           Home</a>
         </li>
       </ul>
