@@ -1,0 +1,54 @@
+diff --git a/wget-list b/wget-list
+index 97226c9055..6322b6a930 100644
+--- a/wget-list
++++ b/wget-list
+@@ -66,14 +66,14 @@ https://archive.apache.org/dist/apr/apr-1.7.6.tar.bz2
+ https://archive.apache.org/dist/apr/apr-util-1.6.6.tar.bz2
+ https://ftpmirror.gnu.org/aspell/aspell-0.60.8.3.tar.gz
+ https://ftpmirror.gnu.org/aspell/dict/en/aspell6-en-2026.02.25-0.tar.bz2
+-https://github.com/boostorg/boost/releases/download/boost-1.92.0/boost-1.92.0-b2-nodocs.tar.xz
++https://github.com/boostorg/boost/releases/download/boost-1.93.0/boost-1.93.0-b2-nodocs.tar.xz
+ https://github.com/google/brotli/archive/v1.2.1/brotli-1.2.1.tar.gz
+ https://downloads.sourceforge.net/clucene/clucene-core-2.3.3.4.tar.gz
+ https://www.linuxfromscratch.org/patches/blfs/svn/clucene-2.3.3.4-contribs_lib-1.patch
+ https://dbus.freedesktop.org/releases/dbus-glib/dbus-glib-0.116.tar.gz
+ https://github.com/google/double-conversion/archive/v3.4.0/double-conversion-3.4.0.tar.gz
+ https://duktape.org/duktape-2.7.0.tar.xz
+-https://github.com/rrthomas/enchant/releases/download/v2.8.21/enchant-2.8.21.tar.gz
++https://github.com/rrthomas/enchant/releases/download/v2.8.22/enchant-2.8.22.tar.gz
+ https://libopenraw.freedesktop.org/download/exempi-2.6.6.tar.xz
+ https://github.com/fastfloat/fast_float/archive/v9.0.0/fast_float-9.0.0.tar.gz
+ https://www.fftw.org/fftw-3.3.11.tar.gz
+@@ -847,7 +847,7 @@ https://download.gnome.org/sources/libwnck/43/libwnck-43.3.tar.xz
+ http://archive.xfce.org/src/xfce/xfce4-dev-tools/4.20/xfce4-dev-tools-4.20.0.tar.bz2
+ https://archive.xfce.org/src/xfce/libxfce4windowing/4.20/libxfce4windowing-4.20.7.tar.bz2
+ https://archive.xfce.org/src/xfce/xfce4-panel/4.20/xfce4-panel-4.20.8.tar.bz2
+-https://archive.xfce.org/src/xfce/thunar/4.20/thunar-4.20.10.tar.bz2
++https://archive.xfce.org/src/xfce/thunar/4.20/thunar-4.20.11.tar.bz2
+ https://archive.xfce.org/src/xfce/thunar-volman/4.20/thunar-volman-4.20.0.tar.bz2
+ https://archive.xfce.org/src/xfce/tumbler/4.20/tumbler-4.20.2.tar.bz2
+ https://archive.xfce.org/src/xfce/xfce4-appfinder/4.20/xfce4-appfinder-4.20.0.tar.bz2
+@@ -989,7 +989,7 @@ https://downloads.xiph.org/releases/opus/opus-1.6.1.tar.gz
+ https://gitlab.freedesktop.org/pipewire/pipewire/-/archive/1.6.12/pipewire-1.6.12.tar.bz2
+ https://www.freedesktop.org/software/pulseaudio/releases/pulseaudio-17.0.tar.xz
+ https://www.kernel.org/pub/linux/bluetooth/sbc-2.2.tar.xz
+-https://www.libsdl.org/release/sdl2-compat-2.32.74.tar.gz
++https://www.libsdl.org/release/sdl2-compat-2.32.76.tar.gz
+ https://www.libsdl.org/release/SDL3-3.4.22.tar.gz
+ https://people.freedesktop.org/~mccann/dist/sound-theme-freedesktop-0.8.tar.bz2
+ https://www.surina.net/soundtouch/soundtouch-2.4.1.tar.gz
+@@ -1000,7 +1000,7 @@ https://taglib.org/releases/taglib-2.3.2.tar.gz
+ https://www.linuxtv.org/downloads/v4l-utils/v4l-utils-1.32.0.tar.xz
+ https://gitlab.freedesktop.org/pipewire/wireplumber/-/archive/0.5.21/wireplumber-0.5.21.tar.bz2
+ https://anduin.linuxfromscratch.org/BLFS/x264/x264-20250815.tar.xz
+-https://github.com/Multicorewareinc/x265/releases/download/4.3/x265_4.3.tar.gz
++https://github.com/Multicorewareinc/x265/releases/download/4.4/x265_4.4.tar.gz
+ https://downloads.sourceforge.net/xine/xine-lib-1.2.13.tar.xz
+ https://www.linuxfromscratch.org/patches/blfs/svn/xine-lib-1.2.13-upstream_fixes-1.patch
+ https://www.linuxfromscratch.org/patches/blfs/svn/xine-lib-1.2.13-gcc15_fixes-1.patch
+@@ -1081,4 +1081,4 @@ https://github.com/elogind/elogind/archive/v257.16/elogind-257.16.tar.gz
+ https://github.com/lfs-book/blocaled/releases/download/v0.7/blocaled-0.7.tar.xz
+ https://github.com/NetworkConfiguration/dhcpcd/releases/download/v10.5.2/dhcpcd-10.5.2.tar.xz
+ https://www.kernel.org/pub/linux/utils/net/bridge-utils/bridge-utils-1.7.1.tar.xz
+-https://nlnetlabs.nl/downloads/unbound/unbound-1.26.2.tar.gz
++https://nlnetlabs.nl/downloads/unbound/unbound-1.26.3.tar.gz
