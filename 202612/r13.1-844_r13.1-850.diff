@@ -1,0 +1,49 @@
+diff --git a/wget-list b/wget-list
+index 6322b6a930..fbbfa85aff 100644
+--- a/wget-list
++++ b/wget-list
+@@ -241,7 +241,7 @@ https://download.gnome.org/sources/gtk-doc/1.37/gtk-doc-1.37.1.tar.xz
+ http://www.andre-simon.de/zip/highlight-4.22.tar.bz2
+ https://github.com/ibus/ibus/archive/1.5.35/ibus-1.5.35.tar.gz
+ https://www.unicode.org/Public/18.0.0/ucd/UCD.zip
+-https://github.com/ImageMagick/ImageMagick/releases/download/7.1.2-37/ImageMagick-7.1.2-37.tar.xz
++https://github.com/ImageMagick/ImageMagick/releases/download/7.1.2-38/ImageMagick-7.1.2-38.tar.xz
+ http://launchpad.net/intltool/trunk/0.51.0/+download/intltool-0.51.0.tar.gz
+ https://salsa.debian.org/iso-codes-team/iso-codes/-/archive/v4.20.1/iso-codes-v4.20.1.tar.gz
+ https://github.com/lsof-org/lsof/releases/download/4.99.7/lsof-4.99.7.tar.gz
+@@ -502,7 +502,7 @@ https://download.gnome.org/sources/pyatspi/2.58/pyatspi-2.58.2.tar.xz
+ https://github.com/pygobject/pycairo/releases/download/v1.29.2/pycairo-1.29.2.tar.gz
+ https://files.pythonhosted.org/packages/source/p/pygdbmi/pygdbmi-0.11.0.0.tar.gz
+ https://files.pythonhosted.org/packages/source/P/Pygments/pygments-2.21.0.tar.gz
+-https://download.gnome.org/sources/pygobject/3.58/pygobject-3.58.1.tar.gz
++https://download.gnome.org/sources/pygobject/3.58/pygobject-3.58.2.tar.gz
+ https://files.pythonhosted.org/packages/source/p/pyparsing/pyparsing-3.3.3.tar.gz
+ https://files.pythonhosted.org/packages/source/p/pyserial/pyserial-3.5.tar.gz
+ https://files.pythonhosted.org/packages/source/p/pytest/pytest-9.2.0.tar.gz
+@@ -616,7 +616,7 @@ https://github.com/thkukuk/libnsl/releases/download/v2.0.1/libnsl-2.0.1.tar.xz
+ https://www.tcpdump.org/release/libpcap-1.11.1.tar.gz
+ https://github.com/rockdaboot/libpsl/releases/download/0.23.3/libpsl-0.23.3.tar.gz
+ https://gitlab.freedesktop.org/slirp/libslirp/-/archive/v4.9.8/libslirp-v4.9.8.tar.bz2
+-https://download.gnome.org/sources/libsoup/3.8/libsoup-3.8.1.tar.xz
++https://download.gnome.org/sources/libsoup/3.8/libsoup-3.8.2.tar.xz
+ https://downloads.sourceforge.net/libtirpc/libtirpc-1.3.8.tar.bz2
+ https://notroj.github.io/neon/neon-0.37.1.tar.gz
+ https://github.com/nghttp2/nghttp2/releases/download/v1.71.0/nghttp2-1.71.0.tar.xz
+@@ -663,7 +663,7 @@ https://www.freedesktop.org/software/libevdev/libevdev-1.14.0.tar.xz
+ https://www.x.org/pub/individual/driver/xf86-input-evdev-2.11.0.tar.xz
+ https://gitlab.freedesktop.org/libinput/libinput/-/archive/1.32.0/libinput-1.32.0.tar.gz
+ https://www.x.org/pub/individual/driver/xf86-input-libinput-1.5.0.tar.xz
+-https://www.x.org/pub/individual/driver/xf86-input-synaptics-1.10.0.tar.xz
++https://www.x.org/pub/individual/driver/xf86-input-synaptics-1.10.1.tar.xz
+ https://github.com/linuxwacom/xf86-input-wacom/releases/download/xf86-input-wacom-1.2.4/xf86-input-wacom-1.2.4.tar.bz2
+ https://www.x.org/pub/individual/app/twm-1.0.13.1.tar.xz
+ https://invisible-mirror.net/archives/xterm/xterm-414.tgz
+@@ -945,7 +945,7 @@ https://github.com/lfs-book/faac/archive/v2.2/faac-2.2.tar.gz
+ https://github.com/knik0/faad2/archive/2.11.4/faad2-2.11.4.tar.gz
+ https://downloads.sourceforge.net/opencore-amr/fdk-aac-3.0.0.tar.gz
+ https://github.com/xiph/flac/releases/download/1.5.0/flac-1.5.0.tar.xz
+-https://github.com/dyne/frei0r/archive/v3.9.0/frei0r-3.9.0.tar.gz
++https://github.com/dyne/frei0r/archive/v3.9.1/frei0r-3.9.1.tar.gz
+ https://downloads.sourceforge.net/gmerlin/gavl-1.4.0.tar.gz
+ https://gstreamer.freedesktop.org/src/gstreamer/gstreamer-1.28.10.tar.xz
+ https://gstreamer.freedesktop.org/src/gst-plugins-base/gst-plugins-base-1.28.10.tar.xz
