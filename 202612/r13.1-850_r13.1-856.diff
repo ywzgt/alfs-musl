@@ -1,0 +1,24 @@
+diff --git a/wget-list b/wget-list
+index fbbfa85aff..99a42d6a12 100644
+--- a/wget-list
++++ b/wget-list
+@@ -15,8 +15,7 @@ https://anduin.linuxfromscratch.org/BLFS/Linux-PAM/Linux-PAM-1.7.4-docs.tar.xz
+ https://downloads.sourceforge.net/liboauth/liboauth-1.0.3.tar.gz
+ https://www.linuxfromscratch.org/patches/blfs/svn/liboauth-1.0.3-openssl-1.1.0-3.patch
+ https://github.com/libpwquality/libpwquality/releases/download/libpwquality-1.4.5/libpwquality-1.4.5.tar.bz2
+-https://kerberos.org/dist/krb5/1.22/krb5-1.22.3.tar.gz
+-https://www.linuxfromscratch.org/patches/blfs/svn/mitkrb-1.22.3-openssl_4_fixes-1.patch
++https://kerberos.org/dist/krb5/1.22/krb5-1.22.4.tar.gz
+ https://ftpmirror.gnu.org/nettle/nettle-4.0.tar.gz
+ https://archive.mozilla.org/pub/security/nss/releases/NSS_3_135_RTM/src/nss-3.135.tar.gz
+ https://www.linuxfromscratch.org/patches/blfs/svn/nss-standalone-1.patch
+@@ -1072,7 +1071,8 @@ https://ftp.math.utah.edu/pub/tex/historic/systems/texlive/2026/texlive-20260301
+ https://ftp.math.utah.edu/pub/tex/historic/systems/texlive/2026/texlive-20260301-texmf.tar.xz
+ https://ftp.math.utah.edu/pub/tex/historic/systems/texlive/2026/texlive-20260301-extra.tar.xz
+ https://downloads.sourceforge.net/asymptote/asymptote-3.16.src.tgz
+-https://github.com/plk/biber/archive/refs/tags/v2.22/biber-2.22.tar.gz
++https://github.com/plk/biber/archive/refs/tags/v2.24/biber-2.24.tar.gz
++https://sourceforge.net/projects/biblatex/files/biblatex-3.23/biblatex-3.23.tds.tgz
+ https://github.com/mgieseki/dvisvgm/releases/download/3.7/dvisvgm-3.7.tar.gz
+ https://ctan.org/indexing/xindy-2.5.1.tar.gz
+ https://www.linuxfromscratch.org/patches/blfs/svn/xindy-2.5.1-upstream_fixes-2.patch
