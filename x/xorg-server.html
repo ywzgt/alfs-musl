@@ -5,18 +5,18 @@
   <head>
     <meta http-equiv="Content-Type" content="application/xhtml+xml; charset=utf-8" />
     <title>
-      Xorg-Server-21.1.26
+      Xorg-Server-26.1.0
     </title>
     <link rel="stylesheet" type="text/css" href="../stylesheets/lfs.css" />
     <meta name="generator" content="DocBook XSL Stylesheets Vsnapshot" />
     <link rel="stylesheet" href="../stylesheets/lfs-print.css" type=
     "text/css" media="print" />
   </head>
-  <body class="blfs" id="blfs-r13.1-871">
+  <body class="blfs" id="blfs-r13.1-885">
     <div class="navheader">
       <h4>
         Beyond Linux<sup>®</sup> From Scratch <span class=
-        "phrase">(systemd</span> Edition) - Version r13.1-871
+        "phrase">(systemd</span> Edition) - Version r13.1-885
       </h4>
       <h3>
         Chapter&nbsp;24.&nbsp;Graphical Environments
@@ -24,9 +24,9 @@
       <ul>
         <li class="prev">
           <a accesskey="p" href="xwayland.html" title=
-          "Xwayland-24.1.15">Prev</a>
+          "Xwayland-26.1.0">Prev</a>
           <p>
-            Xwayland-24.1.15
+            Xwayland-26.1.0
           </p>
         </li>
         <li class="next">
@@ -42,13 +42,13 @@
         </li>
         <li class="home">
           <a accesskey="h" href="../index.html" title=
-          "Beyond Linux® From Scratch  (systemd  Edition) - Version r13.1-871">
+          "Beyond Linux® From Scratch  (systemd  Edition) - Version r13.1-885">
           Home</a>
         </li>
       </ul>
     </div>
     <h1 class="sect1">
-      <a id="xorg-server" name="xorg-server"></a>Xorg-Server-21.1.26
+      <a id="xorg-server" name="xorg-server"></a>Xorg-Server-26.1.0
     </h1>
     <div class="sect1" lang="en" xml:lang="en">
       <div class="package" lang="en" xml:lang="en">
@@ -78,51 +78,29 @@
             <li class="listitem">
               <p>
                 Download (HTTP): <a class="ulink" href=
-                "https://www.x.org/pub/individual/xserver/xorg-server-21.1.26.tar.xz">
-                https://www.x.org/pub/individual/xserver/xorg-server-21.1.26.tar.xz</a>
+                "https://www.x.org/pub/individual/xserver/xorg-server-26.1.0.tar.xz">
+                https://www.x.org/pub/individual/xserver/xorg-server-26.1.0.tar.xz</a>
               </p>
             </li>
             <li class="listitem">
               <p>
-                Download MD5 sum: bbae291f5e85ca0e4ab07a539b8e8af6
+                Download MD5 sum: f2eac2c8104d3ae4df12f52399570e54
               </p>
             </li>
             <li class="listitem">
               <p>
-                Download size: 4.9 MB
+                Download size: 2.8 MB
               </p>
             </li>
             <li class="listitem">
               <p>
-                Estimated disk space required: 197 MB (with tests)
+                Estimated disk space required: 186 MB (with tests)
               </p>
             </li>
             <li class="listitem">
               <p>
                 Estimated build time: 0.3 SBU (using parallelism=4; with
                 tests)
-              </p>
-            </li>
-          </ul>
-        </div>
-        <h3>
-          Additional Downloads
-        </h3>
-        <div class="itemizedlist">
-          <ul class="compact">
-            <li class="listitem">
-              <p>
-                With the removal of the xf86-video-* drivers, the TearFree
-                option is no longer functional. To work around this, upstream
-                has added the TearFree option to the default modesetting
-                driver. This patch backports this feature. Apply this patch
-                if you are going to use Xorg in an environment without a
-                compositor (such as TWM, IceWM, Openbox, or Fluxbox).
-              </p>
-              <p>
-                Optional patch: <a class="ulink" href=
-                "https://www.linuxfromscratch.org/patches/blfs/svn/xorg-server-21.1.26-tearfree_backport-1.patch">
-                https://www.linuxfromscratch.org/patches/blfs/svn/xorg-server-21.1.26-tearfree_backport-1.patch</a>
               </p>
             </li>
           </ul>
@@ -290,12 +268,6 @@
         <h2 class="sect2">
           Installation of Xorg Server
         </h2>
-        <p>
-          First, if you need the TearFree option to work around screen
-          tearing, apply the backported patch:
-        </p>
-        <pre class="userinput"><kbd class=
-        "command">patch -Np1 -i ../xorg-server-21.1.26-tearfree_backport-1.patch</kbd></pre>
         <p>
           Install the server by running the following commands:
         </p>
@@ -490,9 +462,9 @@ mkdir -pv /etc/X11/xorg.conf.d</kbd></pre>
       <ul>
         <li class="prev">
           <a accesskey="p" href="xwayland.html" title=
-          "Xwayland-24.1.15">Prev</a>
+          "Xwayland-26.1.0">Prev</a>
           <p>
-            Xwayland-24.1.15
+            Xwayland-26.1.0
           </p>
         </li>
         <li class="next">
@@ -508,7 +480,7 @@ mkdir -pv /etc/X11/xorg.conf.d</kbd></pre>
         </li>
         <li class="home">
           <a accesskey="h" href="../index.html" title=
-          "Beyond Linux® From Scratch  (systemd  Edition) - Version r13.1-871">
+          "Beyond Linux® From Scratch  (systemd  Edition) - Version r13.1-885">
           Home</a>
         </li>
       </ul>
