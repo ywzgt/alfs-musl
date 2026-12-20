@@ -5,18 +5,18 @@
   <head>
     <meta http-equiv="Content-Type" content="application/xhtml+xml; charset=utf-8" />
     <title>
-      Samba-4.25.3
+      Samba-4.25.4
     </title>
     <link rel="stylesheet" type="text/css" href="../stylesheets/lfs.css" />
     <meta name="generator" content="DocBook XSL Stylesheets Vsnapshot" />
     <link rel="stylesheet" href="../stylesheets/lfs-print.css" type=
     "text/css" media="print" />
   </head>
-  <body class="blfs" id="blfs-r13.1-895">
+  <body class="blfs" id="blfs-r13.1-912">
     <div class="navheader">
       <h4>
         Beyond Linux<sup>®</sup> From Scratch <span class=
-        "phrase">(systemd</span> Edition) - Version r13.1-895
+        "phrase">(systemd</span> Edition) - Version r13.1-912
       </h4>
       <h3>
         Chapter&nbsp;15.&nbsp;Networking Programs
@@ -40,13 +40,13 @@
         </li>
         <li class="home">
           <a accesskey="h" href="../index.html" title=
-          "Beyond Linux® From Scratch  (systemd  Edition) - Version r13.1-895">
+          "Beyond Linux® From Scratch  (systemd  Edition) - Version r13.1-912">
           Home</a>
         </li>
       </ul>
     </div>
     <h1 class="sect1">
-      <a id="samba" name="samba"></a>Samba-4.25.3
+      <a id="samba" name="samba"></a>Samba-4.25.4
     </h1>
     <div class="sect1" lang="en" xml:lang="en">
       <div class="package" lang="en" xml:lang="en">
@@ -81,13 +81,13 @@
             <li class="listitem">
               <p>
                 Download (HTTP): <a class="ulink" href=
-                "https://download.samba.org/pub/samba/stable/samba-4.25.3.tar.gz">
-                https://download.samba.org/pub/samba/stable/samba-4.25.3.tar.gz</a>
+                "https://download.samba.org/pub/samba/stable/samba-4.25.4.tar.gz">
+                https://download.samba.org/pub/samba/stable/samba-4.25.4.tar.gz</a>
               </p>
             </li>
             <li class="listitem">
               <p>
-                Download MD5 sum: 081a538635aa1951da55d9d083af087d
+                Download MD5 sum: 83ea8190faf8e45b2a880093e7a09fab
               </p>
             </li>
             <li class="listitem">
@@ -97,7 +97,7 @@
             </li>
             <li class="listitem">
               <p>
-                Estimated disk space required: 825 MB (with tests)
+                Estimated disk space required: 827 MB (with tests)
               </p>
             </li>
             <li class="listitem">
@@ -142,7 +142,7 @@
           "Linux-PAM-1.7.4">Linux-PAM-1.7.4</a>, <a class="xref" href=
           "../server/lmdb.html" title="lmdb-1.0.4">lmdb-1.0.4</a>, <a class=
           "xref" href="../postlfs/mitkrb.html" title=
-          "MIT Kerberos V5-1.22.4">MIT Kerberos V5-1.22.4</a>, and <a class=
+          "MIT Kerberos V5-1.22.5">MIT Kerberos V5-1.22.5</a>, and <a class=
           "xref" href="../server/openldap.html" title=
           "OpenLDAP-2.7.2">OpenLDAP-2.7.2</a>
         </p>
@@ -152,7 +152,7 @@
         <p class="optional">
           <a class="xref" href="avahi.html" title=
           "Avahi-0.9-rc5">Avahi-0.9-rc5</a>, <a class="xref" href=
-          "../server/bind.html" title="BIND-9.20.31">BIND-9.20.31</a>,
+          "../server/bind.html" title="BIND-9.20.32">BIND-9.20.32</a>,
           <a class="xref" href="../pst/cups.html" title=
           "Cups-2.4.21">Cups-2.4.21</a>, <a class="xref" href=
           "../postlfs/cyrus-sasl.html" title="Cyrus SASL-2.1.28">Cyrus
@@ -343,8 +343,8 @@ install -v -m755    examples/LDAP/{get*,ol*} \
           Enables building with the system version of Kerberos. This
           mitigates security vulnerabilities and reduces build time. Remove
           this if you do not have <a class="xref" href=
-          "../postlfs/mitkrb.html" title="MIT Kerberos V5-1.22.4">MIT
-          Kerberos V5-1.22.4</a> installed.
+          "../postlfs/mitkrb.html" title="MIT Kerberos V5-1.22.5">MIT
+          Kerberos V5-1.22.5</a> installed.
         </p>
         <p>
           <em class="parameter"><code>--with-systemd</code></em>: Enable
@@ -449,7 +449,7 @@ ln -v -sf /usr/bin/smbspool /usr/lib/cups/backend/smb</kbd></pre>
               <div>
                 <div>
                   <h5 class="title">
-                    <a id="id56271" name="id56271"></a>Scenario 1: Minimal
+                    <a id="id56311" name="id56311"></a>Scenario 1: Minimal
                     Standalone Client-Only Installation
                   </h5>
                 </div>
@@ -500,7 +500,7 @@ ln -v -sf /usr/bin/smbspool /usr/lib/cups/backend/smb</kbd></pre>
               <div>
                 <div>
                   <h5 class="title">
-                    <a id="id56296" name="id56296"></a>Scenario 2: Standalone
+                    <a id="id56336" name="id56336"></a>Scenario 2: Standalone
                     File/Print Server
                   </h5>
                 </div>
@@ -593,7 +593,7 @@ ln -v -sf /usr/bin/smbspool /usr/lib/cups/backend/smb</kbd></pre>
               <div>
                 <div>
                   <h5 class="title">
-                    <a id="id56333" name="id56333"></a>Advanced Requirements
+                    <a id="id56373" name="id56373"></a>Advanced Requirements
                   </h5>
                 </div>
               </div>
@@ -614,7 +614,7 @@ ln -v -sf /usr/bin/smbspool /usr/lib/cups/backend/smb</kbd></pre>
               <div>
                 <div>
                   <h5 class="title">
-                    <a id="id56338" name="id56338"></a>Guest account
+                    <a id="id56378" name="id56378"></a>Guest account
                   </h5>
                 </div>
               </div>
@@ -1587,7 +1587,7 @@ ln -v -sf /usr/bin/smbspool /usr/lib/cups/backend/smb</kbd></pre>
         </li>
         <li class="home">
           <a accesskey="h" href="../index.html" title=
-          "Beyond Linux® From Scratch  (systemd  Edition) - Version r13.1-895">
+          "Beyond Linux® From Scratch  (systemd  Edition) - Version r13.1-912">
           Home</a>
         </li>
       </ul>

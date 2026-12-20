@@ -12,11 +12,11 @@
     <link rel="stylesheet" href="../stylesheets/lfs-print.css" type=
     "text/css" media="print" />
   </head>
-  <body class="blfs" id="blfs-r13.1-895">
+  <body class="blfs" id="blfs-r13.1-912">
     <div class="navheader">
       <h4>
         Beyond Linux<sup>®</sup> From Scratch <span class=
-        "phrase">(systemd</span> Edition) - Version r13.1-895
+        "phrase">(systemd</span> Edition) - Version r13.1-912
       </h4>
       <h3>
         Chapter&nbsp;44.&nbsp;Video Utilities
@@ -41,7 +41,7 @@
         </li>
         <li class="home">
           <a accesskey="h" href="../index.html" title=
-          "Beyond Linux® From Scratch  (systemd  Edition) - Version r13.1-895">
+          "Beyond Linux® From Scratch  (systemd  Edition) - Version r13.1-912">
           Home</a>
         </li>
       </ul>
@@ -190,7 +190,7 @@
           "../postlfs/gnutls.html" title="GnuTLS-3.8.14">GnuTLS-3.8.14</a>,
           <a class="xref" href="pulseaudio.html" title=
           "PulseAudio-17.0">PulseAudio-17.0</a>, <a class="xref" href=
-          "../basicnet/samba.html" title="Samba-4.25.3">Samba-4.25.3</a>,
+          "../basicnet/samba.html" title="Samba-4.25.4">Samba-4.25.4</a>,
           <a class="xref" href="speex.html" title=
           "Speex-1.2.1">Speex-1.2.1</a>, <a class="xref" href=
           "../pst/texlive.html" title=
@@ -261,6 +261,13 @@
         </p>
         <pre class="userinput"><kbd class=
         "command">patch -Np1 -i ../ffmpeg-9.1-chromium_method-1.patch</kbd></pre>
+        <p>
+          Next, fix building this package with Vulkan-Headers-1.4.370 or
+          newer:
+        </p>
+        <pre class="userinput"><kbd class=
+        "command">sed 's/VK_KHR_PORTABILITY_SUBSET_EXTENSION_NAME/"VK_KHR_portability_subset"/' \
+    -i libavutil/hwcontext_vulkan.c</kbd></pre>
         <p>
           Install <span class="application">FFmpeg</span> by running the
           following commands:
@@ -803,7 +810,7 @@ grep ^TEST ../fate.log | wc -l</kbd></pre>
         </li>
         <li class="home">
           <a accesskey="h" href="../index.html" title=
-          "Beyond Linux® From Scratch  (systemd  Edition) - Version r13.1-895">
+          "Beyond Linux® From Scratch  (systemd  Edition) - Version r13.1-912">
           Home</a>
         </li>
       </ul>
