@@ -96,7 +96,7 @@ https://s3.amazonaws.com/json-c_releases/releases/json-c-0.19.tar.gz
 https://download.gnome.org/sources/json-glib/1.10/json-glib-1.10.8.tar.xz
 https://git.kernel.org/pub/scm/linux/kernel/git/dhowells/keyutils.git/snapshot/keyutils-1.6.3.tar.gz
 https://codeberg.org/jmoyer/libaio/releases/download/libaio-0.3.113/libaio-0.3.113.tar.gz
-https://github.com/libarchive/libarchive/releases/download/v3.8.11/libarchive-3.8.11.tar.xz
+https://github.com/libarchive/libarchive/releases/download/v3.8.12/libarchive-3.8.12.tar.xz
 https://www.gnupg.org/ftp/gcrypt/libassuan/libassuan-3.0.2.tar.bz2
 https://0pointer.de/public/libatasmart-0.19.tar.xz
 https://github.com/bdwgc/libatomic_ops/releases/download/v7.10.0/libatomic_ops-7.10.0.tar.gz
@@ -245,7 +245,7 @@ http://launchpad.net/intltool/trunk/0.51.0/+download/intltool-0.51.0.tar.gz
 https://salsa.debian.org/iso-codes-team/iso-codes/-/archive/v4.20.1/iso-codes-v4.20.1.tar.gz
 https://github.com/lsof-org/lsof/releases/download/4.99.7/lsof-4.99.7.tar.gz
 https://www.gnupg.org/ftp/gcrypt/pinentry/pinentry-1.3.3.tar.bz2
-https://ftpmirror.gnu.org/screen/screen-5.0.3.tar.gz
+https://ftpmirror.gnu.org/screen/screen-5.0.4.tar.gz
 https://gitlab.freedesktop.org/xdg/shared-mime-info/-/archive/2.5.1/shared-mime-info-2.5.1.tar.gz
 https://ftpmirror.gnu.org/sharutils/sharutils-4.15.2.tar.xz
 https://www.linuxfromscratch.org/patches/blfs/svn/sharutils-4.15.2-consolidated-1.patch
@@ -309,9 +309,9 @@ https://kernel.org/pub/software/utils/dtc/dtc-1.8.1.tar.xz
 https://ftpmirror.gnu.org/gcc/gcc-16.2.0/gcc-16.2.0.tar.xz
 https://github.com/bdwgc/bdwgc/releases/download/v8.2.12/gc-8.2.12.tar.gz
 https://ftpmirror.gnu.org/gdb/gdb-18.1.tar.xz
-https://www.kernel.org/pub/software/scm/git/git-2.56.1.tar.xz
-https://www.kernel.org/pub/software/scm/git/git-manpages-2.56.1.tar.xz
-https://www.kernel.org/pub/software/scm/git/git-htmldocs-2.56.1.tar.xz
+https://www.kernel.org/pub/software/scm/git/git-2.98.0.tar.xz
+https://www.kernel.org/pub/software/scm/git/git-manpages-2.98.0.tar.xz
+https://www.kernel.org/pub/software/scm/git/git-htmldocs-2.98.0.tar.xz
 https://ftpmirror.gnu.org/guile/guile-3.0.12.tar.xz
 https://github.com/llvm/llvm-project/releases/download/llvmorg-23.1.0/llvm-project-23.1.0.src.tar.xz
 https://www.lua.org/ftp/lua-5.5.1.tar.gz
@@ -499,7 +499,7 @@ https://github.com/encukou/py3c/archive/v1.4/py3c-1.4.tar.gz
 https://download.gnome.org/sources/pyatspi/2.58/pyatspi-2.58.2.tar.xz
 https://github.com/pygobject/pycairo/releases/download/v1.29.2/pycairo-1.29.2.tar.gz
 https://files.pythonhosted.org/packages/source/p/pygdbmi/pygdbmi-0.11.0.0.tar.gz
-https://files.pythonhosted.org/packages/source/P/Pygments/pygments-2.21.0.tar.gz
+https://files.pythonhosted.org/packages/source/P/Pygments/pygments-2.21.1.tar.gz
 https://download.gnome.org/sources/pygobject/3.58/pygobject-3.58.2.tar.gz
 https://files.pythonhosted.org/packages/source/p/pyparsing/pyparsing-3.3.4.tar.gz
 https://files.pythonhosted.org/packages/source/p/pyserial/pyserial-3.5.tar.gz
@@ -613,11 +613,11 @@ https://download.gnome.org/sources/libnma/1.10/libnma-1.10.6.tar.xz
 https://github.com/thkukuk/libnsl/releases/download/v2.0.1/libnsl-2.0.1.tar.xz
 https://www.tcpdump.org/release/libpcap-1.11.1.tar.gz
 https://github.com/rockdaboot/libpsl/releases/download/0.23.3/libpsl-0.23.3.tar.gz
-https://gitlab.freedesktop.org/slirp/libslirp/-/archive/v4.9.8/libslirp-v4.9.8.tar.bz2
+https://gitlab.freedesktop.org/slirp/libslirp/-/archive/v4.9.9/libslirp-v4.9.9.tar.bz2
 https://download.gnome.org/sources/libsoup/3.8/libsoup-3.8.2.tar.xz
 https://downloads.sourceforge.net/libtirpc/libtirpc-1.3.8.tar.bz2
 https://notroj.github.io/neon/neon-0.37.1.tar.gz
-https://github.com/nghttp2/nghttp2/releases/download/v1.71.0/nghttp2-1.71.0.tar.xz
+https://github.com/nghttp2/nghttp2/releases/download/v1.72.0/nghttp2-1.72.0.tar.xz
 https://github.com/thkukuk/rpcsvc-proto/releases/download/v1.4.4/rpcsvc-proto-1.4.4.tar.xz
 https://archive.apache.org/dist/serf/serf-1.3.10.tar.bz2
 http://links.twibright.com/download/links-2.30.tar.bz2
@@ -663,7 +663,7 @@ https://www.x.org/pub/individual/driver/xf86-input-libinput-1.5.0.tar.xz
 https://www.x.org/pub/individual/driver/xf86-input-synaptics-1.10.1.tar.xz
 https://github.com/linuxwacom/xf86-input-wacom/releases/download/xf86-input-wacom-1.2.4/xf86-input-wacom-1.2.4.tar.bz2
 https://www.x.org/pub/individual/app/twm-1.0.13.1.tar.xz
-https://invisible-mirror.net/archives/xterm/xterm-414.tgz
+https://invisible-mirror.net/archives/xterm/xterm-415.tgz
 https://www.x.org/pub/individual/app/xclock-1.2.1.tar.xz
 https://www.x.org/pub/individual/app/xinit-1.4.4.tar.xz
 https://github.com/WayfireWM/wayfire/releases/download/v0.11.0/wayfire-0.11.0.tar.xz
@@ -814,7 +814,7 @@ https://download.gnome.org/sources/gnome-user-docs/51/gnome-user-docs-51.2.tar.x
 https://download.gnome.org/sources/yelp/49/yelp-49.2.tar.xz
 https://download.gnome.org/sources/baobab/50/baobab-50.0.tar.xz
 https://download.gnome.org/sources/brasero/3.12/brasero-3.12.4.tar.xz
-https://download.gnome.org/sources/evince/48/evince-48.6.tar.xz
+https://download.gnome.org/sources/evince/48/evince-48.7.tar.xz
 https://download.gnome.org/sources/evolution/3.62/evolution-3.62.2.tar.xz
 https://download.gnome.org/sources/file-roller/44/file-roller-44.8.tar.xz
 https://download.gnome.org/sources/gnome-calculator/51/gnome-calculator-51.1.tar.xz
