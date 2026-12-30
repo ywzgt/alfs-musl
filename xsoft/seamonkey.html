@@ -5,18 +5,18 @@
   <head>
     <meta http-equiv="Content-Type" content="application/xhtml+xml; charset=utf-8" />
     <title>
-      Seamonkey-2.53.24
+      Seamonkey-2.53.25
     </title>
     <link rel="stylesheet" type="text/css" href="../stylesheets/lfs.css" />
     <meta name="generator" content="DocBook XSL Stylesheets Vsnapshot" />
     <link rel="stylesheet" href="../stylesheets/lfs-print.css" type=
     "text/css" media="print" />
   </head>
-  <body class="blfs" id="blfs-r13.1-955">
+  <body class="blfs" id="blfs-r13.1-967">
     <div class="navheader">
       <h4>
         Beyond Linux<sup>®</sup> From Scratch <span class=
-        "phrase">(systemd</span> Edition) - Version r13.1-955
+        "phrase">(systemd</span> Edition) - Version r13.1-967
       </h4>
       <h3>
         Chapter&nbsp;40.&nbsp;Graphical Web Browsers
@@ -42,13 +42,13 @@
         </li>
         <li class="home">
           <a accesskey="h" href="../index.html" title=
-          "Beyond Linux® From Scratch  (systemd  Edition) - Version r13.1-955">
+          "Beyond Linux® From Scratch  (systemd  Edition) - Version r13.1-967">
           Home</a>
         </li>
       </ul>
     </div>
     <h1 class="sect1">
-      <a id="seamonkey" name="seamonkey"></a>Seamonkey-2.53.24
+      <a id="seamonkey" name="seamonkey"></a>Seamonkey-2.53.25
     </h1>
     <div class="sect1" lang="en" xml:lang="en">
       <div class="package" lang="en" xml:lang="en">
@@ -102,28 +102,28 @@
             <li class="listitem">
               <p>
                 Download (HTTP): <a class="ulink" href=
-                "https://archive.seamonkey-project.org/releases/2.53.24/source/seamonkey-2.53.24.source.tar.xz">
-                https://archive.seamonkey-project.org/releases/2.53.24/source/seamonkey-2.53.24.source.tar.xz</a>
+                "https://archive.seamonkey-project.org/releases/2.53.25/source/seamonkey-2.53.25.source.tar.xz">
+                https://archive.seamonkey-project.org/releases/2.53.25/source/seamonkey-2.53.25.source.tar.xz</a>
               </p>
             </li>
             <li class="listitem">
               <p>
-                Download MD5 sum: 1f7bc1087b815cafb85e34ef65505a57
+                Download MD5 sum: 38d43506cf1eb5f008a4212011d900de
               </p>
             </li>
             <li class="listitem">
               <p>
-                Download size: 236 MB
+                Download size: 240 MB
               </p>
             </li>
             <li class="listitem">
               <p>
-                Estimated disk space required: 3.0 GB (140 MB installed)
+                Estimated disk space required: 3.1 GB (143 MB installed)
               </p>
             </li>
             <li class="listitem">
               <p>
-                Estimated build time: 5.1 SBU (with parallelism=8)
+                Estimated build time: 4.2 SBU (with parallelism=8)
               </p>
             </li>
           </ul>
@@ -136,8 +136,8 @@
             <li class="listitem">
               <p>
                 Required patch: <a class="ulink" href=
-                "https://www.linuxfromscratch.org/patches/blfs/svn/seamonkey-2.53.24-clang_23_rust_1_98-1.patch">
-                https://www.linuxfromscratch.org/patches/blfs/svn/seamonkey-2.53.24-clang_23_rust_1_98-1.patch</a>
+                "https://www.linuxfromscratch.org/patches/blfs/svn/seamonkey-2.53.25-clang_23_rust_1_98-1.patch">
+                https://www.linuxfromscratch.org/patches/blfs/svn/seamonkey-2.53.25-clang_23_rust_1_98-1.patch</a>
               </p>
             </li>
           </ul>
@@ -149,8 +149,8 @@
           </h3>
           <p>
             The tarball <span class=
-            "emphasis"><em>seamonkey-2.53.24.source.tar.xz</em></span> will
-            untar to <span class="emphasis"><em>seamonkey-2.53.24</em></span>
+            "emphasis"><em>seamonkey-2.53.25.source.tar.xz</em></span> will
+            untar to <span class="emphasis"><em>seamonkey-2.53.25</em></span>
             directory.
           </p>
         </div>
@@ -237,7 +237,8 @@
         <pre class="userinput"><kbd class=
         "command">cat &gt; mozconfig &lt;&lt; "EOF"
 <code class=
-"literal"># If you have a multicore machine, all cores will be used
+"literal"># If you have a multicore machine, all cores will be used by default
+#mk_add_options MOZ_MAKE_FLAGS="-j8"
 
 # If you have not installed DBus-Glib uncomment this line:
 #ac_add_options --disable-dbus
@@ -352,7 +353,7 @@ sed -i 's/icu-i18n/icu-uc &amp;/' js/moz.configure</kbd></pre>
           above, as well as clang-23 and above:
         </p>
         <pre class="userinput"><kbd class=
-        "command">patch -Np1 -i ../seamonkey-2.53.24-clang_23_rust_1_98-1.patch</kbd></pre>
+        "command">patch -Np1 -i ../seamonkey-2.53.25-clang_23_rust_1_98-1.patch</kbd></pre>
         <p>
           Compile <span class="application">Seamonkey</span> by running the
           following commands:
@@ -389,8 +390,12 @@ PATH=$PATH_PY311 AUTOCONF=true MACH_USE_SYSTEM_PYTHON=1 ./mach build</kbd></pre>
           </p>
         </div>
         <pre class="root"><kbd class=
-        "command">PATH=$PATH_PY311 MACH_USE_SYSTEM_PYTHON=1 ./mach install &amp;&amp;
-chown -R 0:0 /usr/lib/seamonkey                          &amp;&amp;
+        "command">MACH_USE_SYSTEM_PYTHON=1                     \
+MACH_BUILD_PYTHON_NATIVE_PACKAGE_SOURCE=none \
+MOZBUILD_STATE_PATH=$PWD/mozbuild            \
+PATH=/opt/python3.11/bin:$PATH               \
+./mach install                               amp;&amp;
+chown -R 0:0 /usr/lib/seamonkey              &amp;&amp;
 
 cp -v $(find -name seamonkey.1 | head -n1) /usr/share/man/man1</kbd></pre>
         <p>
@@ -577,7 +582,7 @@ ln -sfv /usr/lib/seamonkey/chrome/icons/default/default128.png \
         </li>
         <li class="home">
           <a accesskey="h" href="../index.html" title=
-          "Beyond Linux® From Scratch  (systemd  Edition) - Version r13.1-955">
+          "Beyond Linux® From Scratch  (systemd  Edition) - Version r13.1-967">
           Home</a>
         </li>
       </ul>
