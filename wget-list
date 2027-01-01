@@ -24,7 +24,7 @@ https://github.com/p11-glue/p11-kit/releases/download/0.26.6/p11-kit-0.26.6.tar.
 https://github.com/polkit-org/polkit/archive/128/polkit-128.tar.gz
 https://download.gnome.org/sources/polkit-gnome/0.105/polkit-gnome-0.105.tar.xz
 https://www.linuxfromscratch.org/patches/blfs/svn/polkit-gnome-0.105-consolidated_fixes-1.patch
-https://github.com/shadow-maint/shadow/releases/download/4.20.4/shadow-4.20.4.tar.xz
+https://github.com/shadow-maint/shadow/releases/download/4.21.1/shadow-4.21.1.tar.xz
 https://www.stunnel.org/downloads/archive/5.x/stunnel-5.83.tar.gz
 https://www.sudo.ws/dist/sudo-1.9.17p2.tar.gz
 https://github.com/Tripwire/tripwire-open-source/releases/download/2.4.3.7/tripwire-open-source-2.4.3.7.tar.gz
@@ -53,7 +53,7 @@ https://downloads.sourceforge.net/joe-editor/joe-4.6.tar.gz
 https://download.kde.org/stable/release-service/26.08.3/src/kate-26.08.3.tar.xz
 https://archive.xfce.org/src/apps/mousepad/0.7/mousepad-0.7.1.tar.xz
 https://www.nano-editor.org/dist/v9/nano-9.4.tar.xz
-https://github.com/vim/vim/archive/v9.2.1434/vim-9.2.1434.tar.gz
+https://github.com/vim/vim/archive/v9.2.1638/vim-9.2.1638.tar.gz
 http://gondor.apana.org.au/~herbert/dash/files/dash-0.5.13.6.tar.gz
 https://astron.com/pub/tcsh/tcsh-6.24.16.tar.gz
 https://www.zsh.org/pub/zsh-5.9.3.tar.xz
@@ -138,8 +138,8 @@ https://github.com/libunwind/libunwind/releases/download/v1.10.0/libunwind-1.10.
 https://lttng.org/files/urcu/userspace-rcu-0.15.7.tar.bz2
 https://github.com/libusb/libusb/releases/download/v1.0.30/libusb-1.0.30.tar.bz2
 https://dist.libuv.org/dist/v1.53.0/libuv-v1.53.0.tar.gz
-https://github.com/lfs-book/libxkbcommon/archive/v1.13.2/libxkbcommon-1.13.2.tar.gz
-https://www.linuxfromscratch.org/patches/blfs/svn/libxkbcommon-1.13.2-upstream_fix-1.patch
+https://github.com/lfs-book/libxkbcommon/archive/v1.13.3/libxkbcommon-1.13.3.tar.gz
+https://www.linuxfromscratch.org/patches/blfs/svn/libxkbcommon-1.13.3-upstream_fix-1.patch
 https://download.gnome.org/sources/libxml2/2.15/libxml2-2.15.4.tar.xz
 https://www.w3.org/XML/Test/xmlts20130923.tar.gz
 https://github.com/hughsie/libxmlb/releases/download/0.3.30/libxmlb-0.3.30.tar.xz
@@ -213,6 +213,7 @@ https://github.com/fontforge/libspiro/releases/download/20220722/libspiro-dist-2
 https://storage.googleapis.com/downloads.webmproject.org/releases/webp/libwebp-1.6.0.tar.gz
 https://github.com/mypaint/mypaint-brushes/releases/download/v2.0.2/mypaint-brushes-2.0.2.tar.xz
 https://anduin.linuxfromscratch.org/BLFS/newt/newt-0.52.25.tar.gz
+https://www.linuxfromscratch.org/patches/blfs/svn/newt-0.52.25-tcl9-1.patch
 https://github.com/opencv/opencv/archive/4.13.0/opencv-4.13.0.tar.gz
 https://www.linuxfromscratch.org/patches/blfs/svn/opencv-4.13.0-ffmpeg-9.0.patch
 https://github.com/opencv/opencv_contrib/archive/4.13.0/opencv_contrib-4.13.0.tar.gz
@@ -256,7 +257,7 @@ https://gitlab.com/OldManProgrammer/unix-tree/-/archive/2.3.2/unix-tree-2.3.2.ta
 https://github.com/lurcher/unixODBC/archive/v2.3.14/unixODBC-2.3.14.tar.gz
 https://github.com/flatpak/xdg-dbus-proxy/releases/download/0.1.9/xdg-dbus-proxy-0.1.9.tar.xz
 https://gitlab.freedesktop.org/xdg/xdg-user-dirs/-/archive/v0.20/xdg-user-dirs-v0.20.tar.gz
-https://github.com/ip7z/7zip/archive/26.06/7zip-26.06.tar.gz
+https://github.com/ip7z/7zip/archive/26.07/7zip-26.07.tar.gz
 https://gitlab.freedesktop.org/accountsservice/accountsservice/-/archive/26.27.3/accountsservice-26.27.3.tar.bz2
 https://downloads.sourceforge.net/acpid2/acpid-2.0.34.tar.xz
 https://anduin.linuxfromscratch.org/BLFS/at/at_3.2.5.orig.tar.gz
@@ -286,7 +287,7 @@ https://download.librdf.org/source/rasqal-0.9.33.tar.gz
 https://download.librdf.org/source/redland-1.0.17.tar.gz
 https://github.com/kennylevinsen/seatd/archive/0.9.3/seatd-0.9.3.tar.gz
 https://sysstat.github.io/sysstat-packages/sysstat-12.8.1.tar.xz
-https://github.com/systemd/systemd/archive/v262.2/systemd-262.2.tar.gz
+https://github.com/systemd/systemd/archive/v263/systemd-263.tar.gz
 https://github.com/storaged-project/udisks/releases/download/udisks-2.12.1/udisks-2.12.1.tar.bz2
 https://www.rarlab.com/rar/unrarsrc-7.2.4.tar.gz
 https://gitlab.freedesktop.org/upower/upower/-/archive/v1.91.6/upower-v1.91.6.tar.bz2
@@ -565,7 +566,7 @@ https://downloads.sourceforge.net/scons/SCons-4.11.1.tar.gz
 https://www.jedsoft.org/releases/slang/slang-2.3.3.tar.bz2
 https://archive.apache.org/dist/subversion/subversion-1.15.0.tar.bz2
 https://downloads.sourceforge.net/swig/swig-4.5.1.tar.gz
-https://downloads.sourceforge.net/tcl/tk8.6.18-src.tar.gz
+https://downloads.sourceforge.net/tcl/tk9.0.5-src.tar.gz
 https://dotat.at/prog/unifdef/unifdef-2.12.tar.gz
 https://download.gnome.org/sources/vala/0.56/vala-0.56.19.tar.xz
 https://sourceware.org/pub/valgrind/valgrind-3.28.1.tar.bz2
@@ -956,7 +957,7 @@ https://downloads.sourceforge.net/id3lib/id3lib-3.8.3.tar.gz
 https://www.linuxfromscratch.org/patches/blfs/svn/id3lib-3.8.3-consolidated_patches-1.patch
 https://github.com/lfs-book/intel-media-driver/archive/v26.3.5/intel-media-driver-26.3.5.tar.gz
 https://github.com/intel/intel-vaapi-driver/releases/download/2.4.1/intel-vaapi-driver-2.4.1.tar.bz2
-https://distfiles.adelielinux.org/source/a52dec/a52dec-0.8.0.tar.gz
+https://distfiles.adelielinux.org/source/a52dec/a52dec-0.8.1.tar.gz
 https://downloads.xiph.org/releases/ao/libao-1.2.0.tar.gz
 https://storage.googleapis.com/aom-releases/libaom-3.15.3.tar.gz
 https://github.com/libass/libass/releases/download/0.17.5/libass-0.17.5.tar.xz
